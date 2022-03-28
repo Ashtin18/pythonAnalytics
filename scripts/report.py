@@ -135,6 +135,8 @@ st.text("Seguidamente, calculamos el valor p:")
 code='''
 from scipy.stats import chi2_contingency
 
+import utils.transport
+import utils.session
 stat, p, dof, expected = chi2_contingency(contingency_table)
 print(f'stat={stat:.3f}, p={p:.7f}')
 >>> stat=36.490, p=0.0000008'''
